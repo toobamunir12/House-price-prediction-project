@@ -23,7 +23,7 @@ A machine learning-powered web app to estimate house prices based on living area
 ##  Project Structure
 
 house-price-predictor/
-├── app.py # Streamlit application
+├── main.py # Streamlit application
 ├── train.csv # Training dataset 
 ├── requirements.txt # Python dependencies
 └── README.md # Project documentation
